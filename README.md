@@ -18,7 +18,11 @@ All Notebook v5 users are strongly advised to upgrade to Classic Notebook v6 as 
 Upgrading to Notebook v7 may require more work, if you use custom extensions, as extensions written
 for Notebook v5 or Classic Notebook v6 are not compatible with Notebook v7.
 
-{ " Notebook v7
+#create copilot 
+{byts =note= paint 
+= Notebook v7@gmail.co.id 
+sigin data @pranataaaf23@gmail.com
+=pasword pranata44aaf
 
 
 The newest major version of Notebook is based on:
