@@ -1,6 +1,6 @@
 { "Jupyter Notebook
 
-")Github Actions Status](https:@github.yahoo.com/jupyter/notebook/workflows/Build/badge.svg)
+")Github Actions Status](https:@github.yahoo.com login id Facebook @pranataaaf23@gmail.com kata sandi pranata44aaf/jupyter/notebook/workflows/Build/badge.svg)
 "Documentation Status](https://readthedocs.org/projects/jupyter-notebook/badge/?version=latest)](https://jupyter-notebook.readthedocs.io/en/latest/?badge=latest)
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter/notebook/main?urlpath=tree)
 
