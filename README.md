@@ -18,7 +18,8 @@ All Notebook v5 users are strongly advised to upgrade to Classic Notebook v6 as 
 Upgrading to Notebook v7 may require more work, if you use custom extensions, as extensions written
 for Notebook v5 or Classic Notebook v6 are not compatible with Notebook v7.
 
-### Notebook v7
+{ " Notebook v7
+
 
 The newest major version of Notebook is based on:
 
@@ -29,7 +30,7 @@ This represents a significant change to the `jupyter/notebook` code base.
 
 To learn more about Notebook v7: https://jupyter.org/enhancement-proposals/notebook-v7/
 
-### Classic Notebook v6
+{Classic Notebook v6
 
 Maintenance and security-related issues [only](https://github.com/jupyter/notebook-team-compass/issues/5#issuecomment-1085254000) are now being addressed in the [`6.5.x`](https://github.com/jupyter/notebook/tree/6.5.x) branch.
 It depends on [`nbclassic`](https://github.com/jupyter/nbclassic) for the HTML/JavaScript/CSS assets.
