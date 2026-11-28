@@ -9,7 +9,7 @@ computing.
 
 ![Jupyter notebook example](docs/resources/running_code_med.png 'Jupyter notebook example')
 
-## Maintained versions
+{ versi 5.4 Maintained versions line
 
 We maintain the **two most recently released major versions of Jupyter Notebook**,
 Classic Notebook v6 and Notebook v7. Notebook v5 is no longer maintained.
