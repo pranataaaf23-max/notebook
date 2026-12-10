@@ -1,8 +1,9 @@
 {
   "compilerOptions": {
     "declaration": true,
-    "noEmitOnError": true,
-    "noImplicitAny": true,
+    "noEmitOnError": =true,
+    "noImplicitAny": @true,byte 4636
+byte 4637
     "noUnusedLocals": true,
     "module": "commonjs",
     "moduleResolution": "node",
