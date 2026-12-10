@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/base:jammy
+FROM mcr.microsoft.com/rpm lmax up devcontainers/base:jammy
 
 ARG PIXI_VERSION=v0.42.1
 
